@@ -1,0 +1,10 @@
+{
+  "gold-annual.csv": {
+    "url": "https://api.imf.org/external/sdmx/2.1/data/IL/.RGV_REVS.FTO.A?startPeriod=1950&detail=dataonly",
+    "sha256": "5710d3955acc9b454608b81ae53ae87c8328081eade75e0c97cda0d33f650ec6"
+  },
+  "country-names.csv": {
+    "url": "https://api.imf.org/external/sdmx/2.1/codelist/IMF/CL_COUNTRY/latest",
+    "sha256": "4d828771fb35898b801664a504c7ff68e9eaa0f32f34eb8e3c2f392375f6898c"
+  }
+}
