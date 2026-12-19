@@ -170,7 +170,7 @@
     {
       "name": "biggest-buyers-since-2015",
       "title": "Russia, China and Poland have added the most gold to their reserves since 2015",
-      "description": "Change in official gold holdings from 2015 to 2025, tonnes, for the 12 countries that added at least 80 tonnes (Russia to 2024, its latest figure). Russia added 920 tonnes, China 540 and Poland 450, more than five times what it held in 2015.",
+      "description": "Change in official gold holdings from 2015 to 2025, tonnes, for the 12 countries that added at least 80 tonnes (Russia to 2024, its latest figure). Russia added 920 tonnes, China 540 and Poland 450, which took its holdings to more than five times their 2015 level.",
       "resourceName": "gold-reserves-latest",
       "specType": "plot",
       "spec": {
