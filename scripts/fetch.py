@@ -1,4 +1,4 @@
-"""Download official gold reserves (IMF International Reserves and Foreign Currency Liquidity, IRFCL) and the
+"""Download official gold reserves (IMF International Liquidity, IL) and the
 IMF country code list into archive/.
 
 - archive/gold-annual.csv: SDMX-CSV of indicator RGV_REVS (official reserve assets: monetary gold), unit FTO (fine

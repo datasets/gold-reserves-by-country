@@ -27,7 +27,7 @@
   ],
   "sources": [
     {
-      "title": "International Monetary Fund, International Reserves and Foreign Currency Liquidity (IRFCL): official reserve assets, monetary gold, fine troy ounces, annual",
+      "title": "International Monetary Fund, International Liquidity (IL): gold reserves (volume), fine troy ounces, annual",
       "path": "https://data.imf.org/en/datasets/IMF.STA:IL"
     },
     {

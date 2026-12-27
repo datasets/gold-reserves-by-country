@@ -23,7 +23,7 @@ pkg = {
         "path": "https://www.imf.org/en/About/copyright-and-terms",
     }],
     "sources": [
-        {"title": "International Monetary Fund, International Reserves and Foreign Currency Liquidity (IRFCL): official reserve assets, monetary gold, fine troy ounces, annual",
+        {"title": "International Monetary Fund, International Liquidity (IL): gold reserves (volume), fine troy ounces, annual",
          "path": "https://data.imf.org/en/datasets/IMF.STA:IL"},
         {"title": "IMF SDMX API query used", "path": "https://api.imf.org/external/sdmx/2.1/data/IL/.RGV_REVS.FTO.A?startPeriod=1950&detail=dataonly"},
         {"title": "IMF Copyright and Usage", "path": "https://www.imf.org/en/About/copyright-and-terms"},
