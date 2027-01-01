@@ -8,8 +8,8 @@ NAME = F("name", "string", "Country, institution or group (country names shorten
 TYPE = F("type", "string", "country, institution or group.", constraints={"enum": ["country", "institution", "group"]})
 pkg = {
     "name": "gold-reserves-by-country",
-    "title": "Official Gold Reserves by Country since 1950",
-    "description": "Central banks and the IMF hold about 36,600 tonnes of gold, the most since 1975. Since 2015 Russia, China, Poland, India and Türkiye have added the most; Poland went from 100 tonnes to 550. Official gold holdings of every country and institution reporting to the IMF, for years since 1950 (coverage varies by holder), in tonnes. Updated monthly.",
+    "title": "Gold reserves by country: official gold holdings since 1950",
+    "description": "The United States holds the most gold, 8,134 tonnes at the end of 2025, then Germany with 3,350, Italy 2,452 and France 2,437. Official gold holdings of every country that reports to the IMF, in tonnes, for years since 1950. Poland has gone from 100 tonnes to 550 since 2015. Updated monthly.",
     "status": "monitored",
     "version": "2026.12.0",
     "keywords": [

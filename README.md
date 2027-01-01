@@ -1,4 +1,21 @@
-Central banks and the IMF hold about 36,600 tonnes of gold, the most since 1975. Since 2015 Russia, China, Poland, India and Türkiye have added the most: Poland went from about 100 tonnes to 550. This dataset has the official gold holdings of every country and international institution that reports to the IMF, for years since 1950 (coverage varies by holder), in tonnes and troy ounces, with a table of each holder's latest figure and its change since 2015.
+The United States has the largest gold reserves in the world, 8,134 tonnes at the end of 2025, more than twice as much as Germany, which comes next. This dataset has the official gold holdings of every country and international institution that reports to the IMF, for years since 1950 (coverage varies by holder), in tonnes and troy ounces. Central banks and the IMF hold about 36,600 tonnes between them, the most since 1975.
+
+## The ten countries with the most gold
+
+| Country | Tonnes, end of 2025 | Change since 2015 |
+|---|---|---|
+| United States | 8,134 | 0 |
+| Germany | 3,350 | −31 |
+| Italy | 2,452 | 0 |
+| France | 2,437 | +1 |
+| Russia | 2,333 | +918 |
+| China | 2,306 | +544 |
+| Switzerland | 1,040 | 0 |
+| India | 880 | +323 |
+| Japan | 846 | +81 |
+| Türkiye | 811 | +296 |
+
+Russia's figure is for the end of 2024, its latest. The IMF itself holds 2,814 tonnes.
 
 ## What stands out
 
