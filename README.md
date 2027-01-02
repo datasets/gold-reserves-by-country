@@ -23,6 +23,10 @@ Russia's figure is for the end of 2024, its latest. The IMF itself holds 2,814 t
 - **The buyers since 2015.** Russia added 920 tonnes (to 2024, its latest figure), China 540, Poland 450, India 320 and Türkiye 300. Poland's 550 tonnes are more than five times its 2015 holdings.
 - **The United States still holds the most,** 8,100 tonnes, unchanged in years, ahead of Germany (3,400), the IMF (2,800), Italy (2,500), France (2,400), Russia (2,300) and China (2,300).
 
+## Stories from this data
+
+- [Why is Poland buying so much gold?](https://datahub.io/blog/poland-gold): Poland's central bank had about 100 tonnes of gold in 2017. It now has 700, more than the European Central Bank, and since 2023 no country has reported buying more.
+
 ## Data
 
 - `data/gold-reserves.csv`: one row per country, institution or group and year since 1950: tonnes and fine troy ounces. Groups include the world (G001), advanced and emerging economies, the euro area and regions; institutions are the IMF, the Bank for International Settlements, the European Central Bank and two African regional central banks.
